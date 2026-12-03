@@ -9,6 +9,17 @@ Dùng ảnh đường thật và ảnh mô phỏng (synthetic) từ CARLA để 
 3. Trộn hai nguồn ảnh và thử **augmentation** (biến đổi ảnh huấn luyện).
 4. Ghi kết quả trong [REPORT.md](REPORT.md) rồi làm theo [hướng dẫn nộp bài](SUBMISSION.md).
 
+## Kết quả bản nộp
+
+- **Thí sinh:** Pham Thi Luong - MSSV `2A202603302`
+- **Mã model:** YOLO26n
+- **Cấu hình được chọn:** `thu3` - 30 ảnh thật, 100 ảnh synthetic, `fliplr: 0.5`
+- **AP50 trên ảnh thật:** 51.0 (`thu3`), cải thiện 2.7 điểm so với `real_only` 48.3
+- **Domain gap:** 65.0 điểm AP50
+- **Báo cáo chi tiết:** [REPORT.md](REPORT.md)
+
+Các cấu hình và kết quả train được lưu trong `experiments/`, `results/` và `datasets/`. Nhãn đã rà của hai tập ảnh thật nằm trong `results/test_labels.xml` và `results/train_labels.xml`.
+
 ## 1. Fork repo
 
 1. Mở repo lớp: `https://github.com/VinUni-AI20k/K5-L2L3-Lab-Day18-DomainGap-Augmentation`.

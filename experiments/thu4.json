@@ -1,0 +1,14 @@
+{
+  "note": "Thử mosaic trên cấu hình 100 ảnh synthetic để đánh giá tác động của augmentation nâng cao.",
+  "real": 1,
+  "synth": {
+    "count": 100
+  },
+  "augment": {
+    "mosaic": 0.5
+  },
+  "offline": {},
+  "iterations": 400,
+  "imgsz": 480,
+  "freeze": 10
+}
